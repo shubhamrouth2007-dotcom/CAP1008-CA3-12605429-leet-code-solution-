@@ -32,9 +32,9 @@ Example 2:
 
 ## Solution
 
-- **Language**: C++
+- **Language**: C
 - **Runtime**: 0 ms
-- **Memory**: 7.7 MB
+- **Memory**: 8.3 MB
 
 ---
 
